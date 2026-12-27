@@ -1,6 +1,6 @@
 # Theo Security
 
-A lightweight, privacy-first Windows security scanner built with Python and Tkinter (Python's built-in window toolkit).
+A lightweight, privacy-first Windows security scanner.
 
 Theo Security is made for people who want a simple, transparent tool they can actually understand—without background tracking, ads, or forced cloud uploads.
 
