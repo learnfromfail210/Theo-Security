@@ -18,3 +18,6 @@ Theo Security is made for people who want a simple, transparent tool they can ac
 ### Privacy
 - **No tracking or ads**: Zero telemetry (automatic usage stats), no ads, and no file uploads. Everything stays on your PC.
 - **Opt-in updates**: Internet access only happens when you click **Update Threat Database** and confirm the prompt.
+
+### Web Installer
+
