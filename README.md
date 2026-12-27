@@ -1,19 +1,20 @@
-# Theo-Security
-Lightweight, open-source security toolkit for Windows. Focused on privacy, clear detections, and keeping users in control of their data.
+# Theo Security
 
-## Privacy & Security Notice
+A lightweight, privacy-first Windows security scanner built with Python and Tkinter (Python's built-in window toolkit).
+
+Theo Security is made for people who want a simple, transparent tool they can actually understand—without background tracking, ads, or forced cloud uploads.
+
+## Key Features
+- **Local file scanning**: Checks files on your computer using known threat hashes (digital fingerprints) and simple, readable rules.
+- **Zero tracking**: No telemetry (automatic usage stats), no ads, and no file uploads. Everything stays on your machine.
+- **Opt-in internet access**: The app only connects to the internet when you explicitly choose to update the threat database.
+- **Local quarantine & logs**: Suspicious files are moved to a local quarantine folder and logged so you can review what happened.
+
+## Philosophy
+- **Privacy first**: Your files and scan history belong to you.
+- **Honest about limits**: Simple scanners are great as an extra check, not a replacement for full real-time antivirus protection.
+- **Open & readable**: Source code is kept straightforward so anyone can inspect how it works.
 
 ### Privacy
 - **No tracking or ads**: Zero telemetry (automatic usage stats), no ads, and no file uploads. Everything stays on your PC.
 - **Opt-in updates**: Internet access only happens when you click **Update Threat Database** and confirm the prompt.
-
-### Security & Current Limits
-- **Quarantine behavior**: Flagged files are moved to `%LOCALAPPDATA%\Learnfromfail\TheoSecurity\quarantine` and logged locally. Moved files are **not encrypted**, so treat the folder as sensitive.
-- **Detection scope**: Matches known file hashes (digital fingerprints), plus two basic rules: double extensions (like `.pdf.exe`) and scripts/executables in Temp folders.
-- **Scan blind spots**: Files over **500 MB** are skipped, and symlinks (shortcut-like file links) are ignored.
-- **False alarms**: Temp-folder and double-extension rules can flag legitimate installers or tools.
-- **Not a full antivirus**: Hash lists miss modified malware and cannot replace real-time behavioral protection.
-
-### Download & Update Trust
-- **Threat list source**: Updates pull from a GitHub URL without checksum or signature verification yet.
-- **Release verification (recommended)**: When downloading a `.exe` release, compare its SHA-256 hash (digital fingerprint) against the published checksum before running it.
