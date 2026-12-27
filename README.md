@@ -20,4 +20,8 @@ Theo Security is made for people who want a simple, transparent tool they can ac
 - **Opt-in updates**: Internet access only happens when you click **Update Threat Database** and confirm the prompt.
 
 ## Web Installer (Experimental)
+### Web Installer release note
+TheoSecurity-WebSetup.exe is an NSIS web installer meant to grab the newest GitHub release automatically, but this download path has not been fully verified yet.
 
+If the web installer fails, download the release package manually from this Releases page.
+Keep your main antivirus turned on—Theo Security is meant to be an extra layer, not a replacement.
