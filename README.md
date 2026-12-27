@@ -15,10 +15,6 @@ Theo Security is made for people who want a simple, transparent tool they can ac
 - **Honest about limits**: Simple scanners are great as an extra check, not a replacement for full real-time antivirus protection.
 - **Open & readable**: Source code is kept straightforward so anyone can inspect how it works.
 
-### Privacy
-- **No tracking or ads**: Zero telemetry (automatic usage stats), no ads, and no file uploads. Everything stays on your PC.
-- **Opt-in updates**: Internet access only happens when you click **Update Threat Database** and confirm the prompt.
-
 ## Web Installer (Experimental)
 ### Web Installer release note
 TheoSecurity-WebSetup.exe is an NSIS web installer meant to grab the newest GitHub release automatically, but this download path has not been fully verified yet.
