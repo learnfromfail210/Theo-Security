@@ -1,0 +1,21 @@
+THEO SECURITY 2.0 - PRIVACY NOTICE (Learnfromfail)
+
+No ads, accounts, telemetry or analytics. Theo Security never uploads your files itself.
+
+WEB SETUP: the web installer contacts GitHub to download the newest release.
+
+INTERNET: the installed app connects only when you press "Update database", to download
+a public hash list from GitHub (Neo23x0 signature-base, Detection Rule License 1.1).
+
+WINDOWS ANTIVIRUS: for a second opinion, program and script files are passed to the
+antivirus installed on your PC through Windows AMSI. That antivirus follows its own
+settings, which may include cloud lookups or sample submission.
+
+REAL-TIME PROTECTION: checks new files in Downloads, Desktop, Documents, Temp and
+Startup folders, and programs as they start. Known threats are stopped and quarantined.
+
+LOCAL DATA: %LOCALAPPDATA%\Learnfromfail\TheoSecurity (database, log, quarantine).
+The log records file paths that were flagged. Settings are kept in your registry.
+
+LIMITS: it reacts after a file appears or a program starts, so it cannot block every
+threat. Keep your main antivirus turned on.
