@@ -40,3 +40,15 @@ py -m theo_security --detection "Detection name" --hash "64_HEX_CHARACTERS"
 ```
 
 The command saves `false-positive-report.json` and opens GitHub so you can review the report before submitting it. Use `--no-open` to save only the local report.
+
+## v2.0.1 and v2.0.2
+
+The v2.0.1 release package is available under `releases/v2.0.1/`; the original archive is
+included and its contents are unzipped alongside it.
+
+The C# source snapshot for the v2.0.2 update is under `v2.0.2/source/`. This update:
+
+- bumps application and installer metadata to version 2.0.2;
+- adds a **Report false positive** action to the Quarantine page;
+- saves a local JSON report without uploading file contents;
+- opens a prefilled GitHub Issue only after the user reviews and chooses to continue.
