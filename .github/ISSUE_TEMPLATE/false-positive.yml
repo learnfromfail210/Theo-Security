@@ -1,0 +1,32 @@
+name: False positive report
+description: Report a safe file that Theo Security identified incorrectly
+title: "[False positive] "
+labels:
+  - false-positive
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not upload the file or paste file contents. A SHA-256 hash and basic metadata are enough for the initial review.
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256
+      description: The SHA-256 fingerprint of the file
+      placeholder: "64 hexadecimal characters"
+    validations:
+      required: true
+  - type: input
+    id: detection
+    attributes:
+      label: Detection or rule
+      description: The threat name or rule that matched
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Why is this file safe, and how can maintainers reproduce the detection?
+    validations:
+      required: true

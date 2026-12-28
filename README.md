@@ -21,3 +21,22 @@ TheoSecurity-WebSetup.exe is an NSIS web installer meant to grab the newest GitH
 
 If the web installer fails, download the release package manually from this Releases page.
 Keep your main antivirus turned on—Theo Security is meant to be an extra layer, not a replacement.
+
+## Report a false positive
+
+Theo Security can create a local report and open a prefilled GitHub Issue for review. It does **not** upload the file or file contents. Reports include the file name, size, SHA-256 hash, detection/rule name, app version, and optional user context.
+
+Install the package from the repository root, then create a report:
+
+```powershell
+py -m pip install -e .
+py -m theo_security --detection "Detection name" --path "C:\Downloads\quarantined-file.exe"
+```
+
+If you already know the SHA-256 hash:
+
+```powershell
+py -m theo_security --detection "Detection name" --hash "64_HEX_CHARACTERS"
+```
+
+The command saves `false-positive-report.json` and opens GitHub so you can review the report before submitting it. Use `--no-open` to save only the local report.
